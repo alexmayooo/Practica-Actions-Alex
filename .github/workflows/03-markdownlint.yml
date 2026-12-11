@@ -1,0 +1,28 @@
+name: Comprovar README
+
+on:
+  push:
+    branches:
+      - '**'
+
+jobs:
+  comprovar-readme:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Descarregar repositori
+        uses: actions/checkout@v4
+
+      - name: Comprovar README
+        run: |
+          if [ ! -s README.md ]; then
+            echo "ERROR: README.md no existeix o està buit"
+            exit 1
+          fi
+
+      - name: Comprovar títol principal
+        run: |
+          if ! grep -q '^# ' README.md; then
+            echo "ERROR: README.md no conté un títol principal"
+            exit 1
+          fi

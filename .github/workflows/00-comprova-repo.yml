@@ -1,16 +1,8 @@
 name: Comprobación del repositorio
 
 on:
-  push:
-    paths:
-      - "**.md"
-      - ".github/workflows/**"
   pull_request:
     branches: [main]
-    paths:
-      - "**.md"
-      - ".github/workflows/**"
-
 jobs:
   documents:
     runs-on: ubuntu-latest

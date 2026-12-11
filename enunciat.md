@@ -106,3 +106,4 @@ Lliura un document amb captures que permetin comprovar:
 
 
 🟢 ÚS DE LA IA PERMÈS (NIVELL VERD): Podeu utilitzar la IA lliurement per investigar, estructurar i crear contingut. Recordeu: és obligatori adjuntar l'enllaç de l'auditoria de xat (i/o el registre de prompts) i el treball només es qualificarà un cop superada la validació posterior (defensa oral o vídeo explicatiu).
+Probando el action 2
